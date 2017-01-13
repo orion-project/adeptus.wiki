@@ -1,17 +1,18 @@
 # Adeptus
 
 Adeptus is a tool for issue and task tracking in your personal projects.
-It has not client and server parts, it is only simple desktop application storing your issues in a local database file (sqlite). You choose to place this issue-base into project's version control system or just Dropbox and it will be with you wherever you work on your project.
+It has no client and server parts, it is only simple desktop application storing your issues in a local database file (sqlite). You choose to place this issue database into project's version control system or just in Dropbox and it will be with you wherever you work on your project.
 
 ## Preconditions
 
-A long time I was working on my pet projects like [reZonator](http://rezonator.orion-project.org/), [Spectrum](http://www.spectrum.orion-project.org) and another smaller projects. When I've found some bug or people told me about a error, I had to write down it into a text file to remember and fix it later. When that file became about thousand lines long, the idea was born - it something have to be done with it. So Adeptus was evolved.
+For a long time I was working on my pet projects like [reZonator](http://rezonator.orion-project.org/), [Spectrum](http://www.spectrum.orion-project.org) and another smaller projects. When I've found some bug or people told me about an error, I had to write down it into a text file to remember and fix it later. After the bug had been fixed I marked it with plus sign and left in the file for the sake of history. When that file became about thousand lines long, the idea was born - it something have to be done with it. So Adeptus was evolved.
 
 ## Overview
 
 While there is no time for big manual about the software so there are some screenshots to look around.
 
-TODO
+### Main Window
+![Main Window](./images/main_window.png)
 
 ## Download
 
