@@ -12,7 +12,7 @@ For a long time I was working on my pet projects like [reZonator](http://rezonat
 While there is no time for big manual about the software so there are some screenshots to look around.
 
 ### Main Window
-![Main Window](./images/main_window.png)
+[[images/main_window.png]]
 
 ## Download
 
